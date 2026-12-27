@@ -2,11 +2,11 @@
     "name": "hexawebsystems/laravel-hexa-package-gptzero",
     "description": "GPTZero — AI content detection with per-sentence probability scoring",
     "type": "library",
-    "version": "2.0.10",
+    "version": "2.1.0",
     "license": "MIT",
     "require": {
         "php": "^8.2",
-        "hexawebsystems/laravel-hexa-core": "*"
+        "hexawebsystems/laravel-hexa-core": "^11.20.0"
     },
     "autoload": {
         "psr-4": {
