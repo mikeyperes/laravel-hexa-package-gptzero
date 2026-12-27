@@ -8,7 +8,6 @@ Route::middleware(['web', 'auth', 'locked', 'system_lock', 'two_factor', 'role']
     Route::get('gptzero/settings', [SettingsController::class, 'index'])->name('gptzero.settings');
     Route::post('gptzero/settings', [SettingsController::class, 'save'])->name('gptzero.settings.save');
     Route::post('gptzero/settings/test', [SettingsController::class, 'test'])->name('gptzero.settings.test');
-    Route::post('gptzero/test', [GptZeroController::class, 'testConnection'])->name('gptzero.test');
     Route::get('raw-gptzero', [GptZeroController::class, 'raw'])->name('gptzero.raw');
     Route::post('gptzero/detect', [GptZeroController::class, 'detect'])->name('gptzero.detect');
 });
