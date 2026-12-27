@@ -8,7 +8,7 @@ Sends a text to GPTZero and returns how likely it is that AI wrote it, for the w
 - Package slug: `gptzero`
 - Composer name: `hexawebsystems/laravel-hexa-package-gptzero`
 - PHP namespace: `hexa_package_gptzero`
-- Version: `2.0.9`
+- Version: `2.0.10`
 - Installed on: Publish
 
 ## Required packages and tools
